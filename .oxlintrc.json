@@ -1,0 +1,80 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": [],
+  "categories": {
+    "correctness": "off"
+  },
+  "env": {
+    "builtin": true
+  },
+  "overrides": [
+    {
+      "files": [
+        "src/**/*.{ts,tsx}"
+      ],
+      "rules": {
+        "no-array-constructor": "error",
+        "no-unused-expressions": "error",
+        "no-unused-vars": "error",
+        "solid/jsx-no-duplicate-props": "error",
+        "solid/jsx-no-undef": "error",
+        "solid/jsx-uses-vars": "off",
+        "no-unassigned-vars": "off",
+        "solid/no-unassigned-vars": "error",
+        "solid/no-unknown-namespaces": "error",
+        "solid/validate-jsx-nesting": "error",
+        "solid/no-innerhtml": "error",
+        "solid/jsx-no-script-url": "error",
+        "solid/components-return-once": "warn",
+        "solid/no-destructure": "error",
+        "solid/prefer-for": "error",
+        "solid/reactivity": "warn",
+        "solid/event-handlers": "error",
+        "solid/imports": "warn",
+        "solid/style-prop": "warn",
+        "solid/no-react-deps": "off",
+        "solid/no-react-specific-props": "error",
+        "solid/self-closing-comp": "warn",
+        "solid/no-array-handlers": "off",
+        "solid/prefer-show": "off",
+        "solid/no-proxy-apis": "off",
+        "solid/prefer-classlist": "off",
+        "solid/removed-api": "error",
+        "solid/no-single-arg-create-effect": "error",
+        "solid/no-store-mutation-outside-setter": "error",
+        "solid/no-write-in-pure-computation": "error",
+        "solid/no-unused-signal": "warn",
+        "solid/no-accessor-as-prop": "error",
+        "solid/no-boolean-enumerated-attribute": "error",
+        "solid/prefer-structured-class": "warn",
+        "solid/valid-use-server": "error",
+        "solid/require-async-server-function": "error",
+        "solid/no-invalid-server-capture": "error",
+        "solid/no-browser-globals-in-server-function": "error",
+        "typescript/ban-ts-comment": "error",
+        "typescript/no-duplicate-enum-values": "error",
+        "typescript/no-empty-object-type": "error",
+        "typescript/no-explicit-any": "error",
+        "typescript/no-extra-non-null-assertion": "error",
+        "typescript/no-misused-new": "error",
+        "typescript/no-namespace": "error",
+        "typescript/no-non-null-asserted-optional-chain": "error",
+        "typescript/no-require-imports": "error",
+        "typescript/no-this-alias": "error",
+        "typescript/no-unnecessary-type-constraint": "error",
+        "typescript/no-unsafe-declaration-merging": "error",
+        "typescript/no-unsafe-function-type": "error",
+        "typescript/no-wrapper-object-types": "error",
+        "typescript/prefer-as-const": "error",
+        "typescript/prefer-namespace-keyword": "error",
+        "typescript/triple-slash-reference": "error"
+      },
+      "jsPlugins": [
+        "eslint-plugin-solid"
+      ],
+      "plugins": [
+        "typescript"
+      ]
+    }
+  ]
+}
