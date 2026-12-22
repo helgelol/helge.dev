@@ -7,8 +7,8 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"e2e": "playwright test",
-		"prettier": "prettier --check src",
-		"eslint": "eslint",
+		"fmt": "oxfmt --check src",
+		"lint": "oxlint src",
 		"clean": "rm -rf node_modules build dist test-results playwright-report"
 	},
 	"devDependencies": {
@@ -17,14 +17,13 @@
 		"@solidjs/router": "^2.0.1",
 		"@solidjs/vite-plugin": "^3.0.1",
 		"@solidjs/web": "^2.0.5",
-		"@typescript-eslint/eslint-plugin": "^8.76.0",
-		"@typescript-eslint/parser": "^8.76.0",
-		"eslint": "^10.17.0",
 		"eslint-plugin-solid": "^0.20.1",
-		"prettier": "^3.10.3",
+		"oxfmt": "^0.84.0",
+		"oxlint": "^1.99.0",
+		"oxlint-tsgolint": "^7.1.2000",
 		"solid-icons": "^2.0.0",
 		"solid-js": "^2.0.5",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"vite": "^8.4.4"
 	},
 	"type": "module"

@@ -29,7 +29,7 @@ function Layout(props: ParentProps) {
 	const [copied, setCopied] = createSignal(false);
 
 	const copy = () => {
-		window.navigator.clipboard.writeText(Email);
+		void window.navigator.clipboard.writeText(Email);
 	};
 
 	const handleCopy = () => {

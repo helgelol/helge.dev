@@ -20,7 +20,7 @@ export default function Modal(props: ModalProps) {
 
 	return (
 		<Show when={modalOpened()}>
-			<div class={`modal${closing() ? ' closing' : ''}`}>
+			<div class={['modal', { closing: closing() }]}>
 				<div class="backdrop" onClick={close} role="button" tabindex={0} onKeyPress={close} />
 				<div class="content-wrapper">
 					<div class="content">{props.children}</div>

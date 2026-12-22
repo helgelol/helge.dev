@@ -45,7 +45,7 @@ export default function NavBar() {
 				<div class="buttons">
 					<For each={routes}>
 						{(route) => (
-							<a class={`button${isActive(route.href) ? ' selected' : ''}`} href={route.href}>
+							<a class={['button', { selected: isActive(route.href) }]} href={route.href}>
 								{route.label}
 							</a>
 						)}
@@ -55,7 +55,7 @@ export default function NavBar() {
 			<div class="responsiveButtons buttons">
 				<For each={routes}>
 					{(route) => (
-						<a class={`button${isActive(route.href) ? ' selected' : ''}`} href={route.href}>
+						<a class={['button', { selected: isActive(route.href) }]} href={route.href}>
 							{route.label}
 						</a>
 					)}
