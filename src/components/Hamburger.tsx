@@ -9,7 +9,7 @@ export default function Hamburger(props: HamburgerProps) {
 	return (
 		<button
 			aria-label="menu-burger-button"
-			class={`hamburger${props.open ? ' open' : ''}`}
+			class={['hamburger', { open: props.open }]}
 			// eslint-disable-next-line solid/reactivity
 			onClick={props.onClick}
 		>
