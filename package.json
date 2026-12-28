@@ -24,7 +24,7 @@
 		"solid-icons": "^2.0.0",
 		"solid-js": "^2.0.6",
 		"typescript": "^7.1.2",
-		"vite": "^8.4.5"
+		"vite": "^8.4.6"
 	},
 	"type": "module"
 }
